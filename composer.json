@@ -22,7 +22,7 @@
 		"corpus/php-cs-fixer-config": "=0.1.1",
 		"donatj/drop": "=1.1.1",
 		"donatj/mddoc": "=0.14.1",
-		"friendsofphp/php-cs-fixer": "=3.95.27",
+		"friendsofphp/php-cs-fixer": "=3.95.32",
 		"phpstan/phpstan": "=2.3.4",
 		"phpunit/phpunit": "^11.0 || ^13.4",
 		"squizlabs/php_codesniffer": "=4.0.4"
